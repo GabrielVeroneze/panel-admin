@@ -183,7 +183,7 @@ describe('Products delete integration', () => {
         await user.click(checkboxes[2])
 
         const deleteButton = screen.getByRole('button', {
-            name: /delete selected users/i,
+            name: 'Delete selected items',
         })
 
         expect(deleteButton).toBeEnabled()
@@ -235,7 +235,7 @@ describe('Products delete integration', () => {
         await user.click(checkboxes[3])
 
         const deleteButton = screen.getByRole('button', {
-            name: /delete selected users/i,
+            name: 'Delete selected items',
         })
 
         expect(deleteButton).toBeEnabled()
