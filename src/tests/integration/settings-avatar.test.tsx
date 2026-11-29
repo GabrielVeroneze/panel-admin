@@ -289,10 +289,12 @@ describe('Settings integration - avatar', () => {
 
         expect(screen.getByText('Administrator')).toBeInTheDocument()
 
-        expect(
-            screen.getByRole('button', {
-                name: /change picture/i,
-            }),
-        ).toBeInTheDocument()
+        await waitFor(() => {
+            expect(
+                screen.getByRole('button', {
+                    name: /change picture/i,
+                }),
+            ).toBeEnabled()
+        })
     })
 })
