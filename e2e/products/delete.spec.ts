@@ -121,7 +121,7 @@ test.describe('Products deletion', () => {
         )
 
         await page
-            .getByRole('button', { name: 'Delete selected users' })
+            .getByRole('button', { name: 'Delete selected items' })
             .click()
 
         const deleteResponse = await deleteResponsePromise
