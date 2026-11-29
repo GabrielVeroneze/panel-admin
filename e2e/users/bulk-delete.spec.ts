@@ -37,7 +37,7 @@ test.describe('Bulk users deletion', () => {
         await page.goto('/users')
 
         const deleteButton = page.getByRole('button', {
-            name: 'Delete selected users',
+            name: 'Delete selected items',
         })
 
         await expect(deleteButton).toBeDisabled()
