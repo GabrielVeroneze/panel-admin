@@ -72,7 +72,12 @@ test.describe('Sign in', () => {
         await page.getByLabel('Password').fill('ValidPassword123!')
         await page.getByRole('button', { name: 'Sign In' }).click()
 
-        await expect(page.getByText('Invalid credentials')).toBeVisible()
+        await expect(
+            page.getByText(
+                'The service is temporarily unavailable. Please try again later.',
+            ),
+        ).toBeVisible()
+
         await expect(page).toHaveURL('/auth/sign-in')
     })
 })
