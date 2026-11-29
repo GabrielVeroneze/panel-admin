@@ -184,10 +184,10 @@ describe('Products API errors integration', () => {
         expect(screen.queryByText('MacBook Pro')).not.toBeInTheDocument()
 
         expect(
-            screen.queryByRole('heading', {
+            screen.getByRole('heading', {
                 name: /create product/i,
             }),
-        ).not.toBeInTheDocument()
+        ).toBeInTheDocument()
     })
 
     test('does not update the product when the update request fails', async () => {
@@ -247,10 +247,10 @@ describe('Products API errors integration', () => {
         expect(store.getState().products.data?.total).toBe(2)
 
         expect(
-            screen.queryByRole('heading', {
+            screen.getByRole('heading', {
                 name: /edit product/i,
             }),
-        ).not.toBeInTheDocument()
+        ).toBeInTheDocument()
     })
 
     test('does not remove the product when the delete request fails', async () => {
@@ -305,10 +305,10 @@ describe('Products API errors integration', () => {
         expect(store.getState().products.data?.total).toBe(2)
 
         expect(
-            screen.queryByRole('heading', {
+            screen.getByRole('heading', {
                 name: /edit product/i,
             }),
-        ).not.toBeInTheDocument()
+        ).toBeInTheDocument()
     })
 
     test('does not remove selected products when the bulk delete request fails', async () => {
@@ -346,7 +346,7 @@ describe('Products API errors integration', () => {
         await user.click(checkboxes[2])
 
         const deleteButton = screen.getByRole('button', {
-            name: /delete selected users/i,
+            name: 'Delete selected items',
         })
 
         expect(deleteButton).toBeEnabled()
@@ -360,11 +360,12 @@ describe('Products API errors integration', () => {
         })
 
         expect(screen.getByText('iPhone 15')).toBeInTheDocument()
-
         expect(screen.getByText('Galaxy S24')).toBeInTheDocument()
 
         expect(store.getState().products.data?.total).toBe(2)
 
-        expect(deleteButton).toBeDisabled()
+        expect(checkboxes[1]).toBeChecked()
+        expect(checkboxes[2]).toBeChecked()
+        expect(deleteButton).toBeEnabled()
     })
 })
