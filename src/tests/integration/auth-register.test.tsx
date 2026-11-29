@@ -57,7 +57,7 @@ describe('Auth - register integration', () => {
         const user = userEvent.setup()
 
         server.use(
-            http.post('/auth/sign-up', () => {
+            http.post('/api/auth/sign-up', () => {
                 return HttpResponse.json(
                     {
                         message: 'Unable to create account',
