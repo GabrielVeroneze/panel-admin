@@ -94,7 +94,7 @@ test.describe('Sign up', () => {
 
         await page.getByRole('button', { name: 'Create account' }).click()
 
-        await expect(page.getByText('Unable to create account')).toBeVisible()
+        await expect(page.getByText('Email already registered')).toBeVisible()
 
         await expect(page).toHaveURL('/auth/sign-up')
     })
