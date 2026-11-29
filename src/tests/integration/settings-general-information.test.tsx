@@ -268,6 +268,22 @@ describe('Settings integration - general information', () => {
             ).toEqual(currentSettings.generalInformation)
         })
 
+        await waitFor(() => {
+            const generalInformationForm = screen
+                .getByLabelText('First Name')
+                .closest('form')
+
+            if (!generalInformationForm) {
+                throw new Error('General information form was not found')
+            }
+
+            expect(
+                within(generalInformationForm).getByRole('button', {
+                    name: 'Update',
+                }),
+            ).toBeEnabled()
+        })
+
         const updatedForm = getGeneralInformationForm()
 
         expect(updatedForm.firstNameInput).toHaveValue('Jane')
