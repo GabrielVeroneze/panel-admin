@@ -232,8 +232,8 @@ describe('useDataSelection', () => {
     })
 
     describe('handleDelete', () => {
-        it('calls onDelete with the selected ids', () => {
-            const handleDelete = vi.fn()
+        it('calls onDelete with the selected ids', async () => {
+            const handleDelete = vi.fn().mockResolvedValue(undefined)
 
             const { result } = renderHook(() =>
                 useDataSelection({
@@ -248,16 +248,16 @@ describe('useDataSelection', () => {
                 result.current.toggleSelect(3)
             })
 
-            act(() => {
-                result.current.handleDelete()
+            await act(async () => {
+                await result.current.handleDelete()
             })
 
             expect(handleDelete).toHaveBeenCalledTimes(1)
             expect(handleDelete).toHaveBeenCalledWith([1, 3])
         })
 
-        it('clears the selection after deleting', () => {
-            const handleDelete = vi.fn()
+        it('clears the selection after deleting', async () => {
+            const handleDelete = vi.fn().mockResolvedValue(undefined)
 
             const { result } = renderHook(() =>
                 useDataSelection({
@@ -272,10 +272,11 @@ describe('useDataSelection', () => {
                 result.current.toggleSelect(2)
             })
 
-            act(() => {
-                result.current.handleDelete()
+            await act(async () => {
+                await result.current.handleDelete()
             })
 
+            expect(handleDelete).toHaveBeenCalledWith([1, 2])
             expect(result.current.selectedIds).toEqual([])
             expect(result.current.hasSelection).toBe(false)
             expect(result.current.allSelected).toBe(false)
