@@ -110,7 +110,7 @@ describe('Users delete integration', () => {
         await user.click(checkboxes[2])
 
         const deleteButton = screen.getByRole('button', {
-            name: 'Delete selected users',
+            name: 'Delete selected items',
         })
 
         expect(deleteButton).toBeEnabled()
