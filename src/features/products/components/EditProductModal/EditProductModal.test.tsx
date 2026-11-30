@@ -32,6 +32,10 @@ const renderModal = (
             onUpdate={onUpdate}
             onClose={onClose}
             onDelete={onDelete}
+            loading={false}
+            error={null}
+            deleteLoading={false}
+            deleteError={null}
             {...overrides}
         />,
     )
