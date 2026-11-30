@@ -43,6 +43,16 @@ vi.mock('@/features/products/components', () => ({
 describe('CreateProductForm', () => {
     const formId = 'create-product-form'
 
+    const renderForm = (onSubmit = vi.fn()) => {
+        return render(
+            <CreateProductForm
+                formId={formId}
+                onSubmit={onSubmit}
+                error={null}
+            />,
+        )
+    }
+
     const createFile = (name = 'product.png', type = 'image/png') =>
         new File(['image'], name, {
             type,
@@ -53,13 +63,13 @@ describe('CreateProductForm', () => {
     })
 
     it('renders the form with the provided id', () => {
-        render(<CreateProductForm formId={formId} onSubmit={vi.fn()} />)
+        renderForm()
 
         expect(document.getElementById(formId)).toBeInTheDocument()
     })
 
     it('renders all product fields', () => {
-        render(<CreateProductForm formId={formId} onSubmit={vi.fn()} />)
+        renderForm()
 
         expect(
             screen.getByRole('textbox', {
@@ -97,7 +107,7 @@ describe('CreateProductForm', () => {
     it('does not call onSubmit when the form is submitted with invalid data', async () => {
         const onSubmit = vi.fn()
 
-        render(<CreateProductForm formId={formId} onSubmit={onSubmit} />)
+        renderForm(onSubmit)
 
         fireEvent.submit(document.getElementById(formId)!)
 
@@ -110,7 +120,7 @@ describe('CreateProductForm', () => {
         const onSubmit = vi.fn()
         const user = userEvent.setup()
 
-        render(<CreateProductForm formId={formId} onSubmit={onSubmit} />)
+        renderForm(onSubmit)
 
         await user.type(
             screen.getByRole('textbox', {
@@ -184,7 +194,7 @@ describe('CreateProductForm', () => {
         const onSubmit = vi.fn()
         const user = userEvent.setup()
 
-        render(<CreateProductForm formId={formId} onSubmit={onSubmit} />)
+        renderForm(onSubmit)
 
         await user.type(
             screen.getByRole('textbox', {
@@ -252,5 +262,19 @@ describe('CreateProductForm', () => {
 
         expect(submittedData.images).toHaveLength(1)
         expect(submittedData.images[0]).toBeInstanceOf(File)
+    })
+
+    it('renders the error message when provided', () => {
+        render(
+            <CreateProductForm
+                formId={formId}
+                onSubmit={vi.fn()}
+                error="Unable to create product."
+            />,
+        )
+
+        expect(screen.getByRole('alert')).toHaveTextContent(
+            'Unable to create product.',
+        )
     })
 })
