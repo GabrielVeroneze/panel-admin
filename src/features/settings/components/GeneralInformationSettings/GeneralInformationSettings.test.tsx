@@ -73,6 +73,7 @@ describe('GeneralInformationSettings', () => {
         vi.mocked(useGeneralInformationForm).mockReturnValue({
             form: form as never,
             onSubmit: onSubmit as never,
+            generalInformationLoading: false,
         })
     })
 
@@ -197,6 +198,7 @@ describe('GeneralInformationSettings', () => {
         vi.mocked(useGeneralInformationForm).mockReturnValue({
             form: formWithErrors as never,
             onSubmit: onSubmit as never,
+            generalInformationLoading: false,
         })
 
         render(<GeneralInformationSettings data={data} loading={false} />)
