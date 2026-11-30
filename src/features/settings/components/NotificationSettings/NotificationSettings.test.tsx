@@ -98,6 +98,7 @@ const setup = (
 ) => {
     vi.mocked(useNotificationPreferences).mockReturnValue({
         updateNotification: mocks.updateNotification,
+        notificationsLoading: false,
     })
 
     return render(
