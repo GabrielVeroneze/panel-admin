@@ -82,6 +82,7 @@ describe('EmailSettings', () => {
 
         vi.mocked(useEmailPreferences).mockReturnValue({
             updateEmailPreference,
+            emailSettingsLoading: false,
         })
     })
 
