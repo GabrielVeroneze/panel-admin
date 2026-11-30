@@ -20,6 +20,7 @@ describe('ConnectedAccountItem', () => {
     it('renders the account information', () => {
         vi.mocked(useConnectedAccount).mockReturnValue({
             handleDisconnect: vi.fn(),
+            isLoading: false,
         })
 
         render(<ConnectedAccountItem account={account} />)
@@ -35,6 +36,7 @@ describe('ConnectedAccountItem', () => {
     it('renders the account avatar with the account data', () => {
         vi.mocked(useConnectedAccount).mockReturnValue({
             handleDisconnect: vi.fn(),
+            isLoading: false,
         })
 
         render(<ConnectedAccountItem account={account} />)
@@ -50,6 +52,7 @@ describe('ConnectedAccountItem', () => {
     it('renders the disconnect button', () => {
         vi.mocked(useConnectedAccount).mockReturnValue({
             handleDisconnect: vi.fn(),
+            isLoading: false,
         })
 
         render(<ConnectedAccountItem account={account} />)
@@ -60,10 +63,11 @@ describe('ConnectedAccountItem', () => {
     })
 
     it('calls handleDisconnect when the disconnect button is clicked', () => {
-        const handleDisconnect = vi.fn()
+        const handleDisconnect = vi.fn().mockResolvedValue(undefined)
 
         vi.mocked(useConnectedAccount).mockReturnValue({
             handleDisconnect,
+            isLoading: false,
         })
 
         render(<ConnectedAccountItem account={account} />)
@@ -76,6 +80,7 @@ describe('ConnectedAccountItem', () => {
     it('passes the account to useConnectedAccount', () => {
         vi.mocked(useConnectedAccount).mockReturnValue({
             handleDisconnect: vi.fn(),
+            isLoading: false,
         })
 
         render(<ConnectedAccountItem account={account} />)
@@ -86,6 +91,7 @@ describe('ConnectedAccountItem', () => {
     it('uses the large transparent variant for the disconnect button', () => {
         vi.mocked(useConnectedAccount).mockReturnValue({
             handleDisconnect: vi.fn(),
+            isLoading: false,
         })
 
         render(<ConnectedAccountItem account={account} />)
