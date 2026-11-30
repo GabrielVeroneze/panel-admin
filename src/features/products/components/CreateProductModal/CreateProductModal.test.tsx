@@ -8,6 +8,8 @@ describe('CreateProductModal', () => {
         open: true,
         onCreate: vi.fn(),
         onClose: vi.fn(),
+        loading: false,
+        error: null,
     }
 
     const renderModal = (props: Partial<typeof defaultProps> = {}) => {
@@ -106,7 +108,13 @@ describe('CreateProductModal', () => {
         const onCreate = vi.fn()
 
         render(
-            <CreateProductModal open onCreate={onCreate} onClose={vi.fn()} />,
+            <CreateProductModal
+                open
+                onCreate={onCreate}
+                onClose={vi.fn()}
+                loading={false}
+                error={null}
+            />,
         )
 
         const file = new File(['image'], 'product.jpg', {
