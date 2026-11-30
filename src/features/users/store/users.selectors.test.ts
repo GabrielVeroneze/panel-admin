@@ -15,9 +15,21 @@ const createUser = (overrides = {}) => ({
     ...overrides,
 })
 
-const createState = (users: RootState['users']): RootState =>
+const createState = (
+    users: Pick<RootState['users'], 'data' | 'loading'>,
+): RootState =>
     ({
-        users,
+        users: {
+            ...users,
+            createLoading: false,
+            createError: null,
+            updateLoading: false,
+            updateError: null,
+            deleteUserLoading: false,
+            deleteUserError: null,
+            deleteUsersLoading: false,
+            deleteUsersError: null,
+        },
     }) as RootState
 
 describe('selectUsersList', () => {
