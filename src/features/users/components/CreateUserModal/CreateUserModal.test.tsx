@@ -132,6 +132,8 @@ describe('CreateUserModal', () => {
                 open={true}
                 onCreate={onCreate}
                 onClose={onClose}
+                loading={false}
+                error={null}
             />,
         )
 
@@ -147,6 +149,8 @@ describe('CreateUserModal', () => {
                 open={false}
                 onCreate={onCreate}
                 onClose={onClose}
+                loading={false}
+                error={null}
             />,
         )
 
@@ -162,6 +166,8 @@ describe('CreateUserModal', () => {
                 open={true}
                 onCreate={onCreate}
                 onClose={onClose}
+                loading={false}
+                error={null}
             />,
         )
 
@@ -182,6 +188,8 @@ describe('CreateUserModal', () => {
                 open={true}
                 onCreate={onCreate}
                 onClose={onClose}
+                loading={false}
+                error={null}
             />,
         )
 
@@ -199,6 +207,8 @@ describe('CreateUserModal', () => {
                 open={true}
                 onCreate={onCreate}
                 onClose={onClose}
+                loading={false}
+                error={null}
             />,
         )
 
@@ -234,6 +244,8 @@ describe('CreateUserModal', () => {
                 open={true}
                 onCreate={onCreate}
                 onClose={onClose}
+                loading={false}
+                error={null}
             />,
         )
 
@@ -258,6 +270,8 @@ describe('CreateUserModal', () => {
                 open={true}
                 onCreate={onCreate}
                 onClose={onClose}
+                loading={false}
+                error={null}
             />,
         )
 
@@ -279,6 +293,8 @@ describe('CreateUserModal', () => {
                 open={true}
                 onCreate={onCreate}
                 onClose={onClose}
+                loading={false}
+                error={null}
             />,
         )
 
