@@ -23,6 +23,7 @@ describe('SocialAccountItem', () => {
     it('renders the platform label', () => {
         vi.mocked(useSocialAccount).mockReturnValue({
             handleToggleConnection,
+            isLoading: false,
         })
 
         render(
@@ -42,6 +43,7 @@ describe('SocialAccountItem', () => {
     it('renders "Not connected" when the account is not connected', () => {
         vi.mocked(useSocialAccount).mockReturnValue({
             handleToggleConnection,
+            isLoading: false,
         })
 
         render(
@@ -60,6 +62,7 @@ describe('SocialAccountItem', () => {
     it('renders "Not connected" when the account is connected but has no URL', () => {
         vi.mocked(useSocialAccount).mockReturnValue({
             handleToggleConnection,
+            isLoading: false,
         })
 
         render(
@@ -78,6 +81,7 @@ describe('SocialAccountItem', () => {
     it('renders the account URL when the account is connected', () => {
         vi.mocked(useSocialAccount).mockReturnValue({
             handleToggleConnection,
+            isLoading: false,
         })
 
         render(
@@ -108,6 +112,7 @@ describe('SocialAccountItem', () => {
     ] as const)('renders the correct label for %s', (platform, label) => {
         vi.mocked(useSocialAccount).mockReturnValue({
             handleToggleConnection,
+            isLoading: false,
         })
 
         render(<SocialAccountItem account={createAccount({ platform })} />)
@@ -123,6 +128,7 @@ describe('SocialAccountItem', () => {
     it('renders "Connect" when the account is not connected', () => {
         vi.mocked(useSocialAccount).mockReturnValue({
             handleToggleConnection,
+            isLoading: false,
         })
 
         render(
@@ -145,6 +151,7 @@ describe('SocialAccountItem', () => {
     it('renders "Disconnect" when the account is connected', () => {
         vi.mocked(useSocialAccount).mockReturnValue({
             handleToggleConnection,
+            isLoading: false,
         })
 
         render(
@@ -174,6 +181,7 @@ describe('SocialAccountItem', () => {
 
         vi.mocked(useSocialAccount).mockReturnValue({
             handleToggleConnection,
+            isLoading: false,
         })
 
         render(<SocialAccountItem account={createAccount()} />)
@@ -190,6 +198,7 @@ describe('SocialAccountItem', () => {
     it('passes the account to useSocialAccount', () => {
         vi.mocked(useSocialAccount).mockReturnValue({
             handleToggleConnection,
+            isLoading: false,
         })
 
         const account = createAccount({
@@ -206,6 +215,7 @@ describe('SocialAccountItem', () => {
     it('uses the large size for the button', () => {
         vi.mocked(useSocialAccount).mockReturnValue({
             handleToggleConnection,
+            isLoading: false,
         })
 
         render(<SocialAccountItem account={createAccount()} />)
@@ -220,6 +230,7 @@ describe('SocialAccountItem', () => {
     it('uses the primary variant when the account is not connected', () => {
         vi.mocked(useSocialAccount).mockReturnValue({
             handleToggleConnection,
+            isLoading: false,
         })
 
         render(
@@ -240,6 +251,7 @@ describe('SocialAccountItem', () => {
     it('uses the transparent variant when the account is connected', () => {
         vi.mocked(useSocialAccount).mockReturnValue({
             handleToggleConnection,
+            isLoading: false,
         })
 
         render(
