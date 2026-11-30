@@ -54,7 +54,11 @@ describe('CreateUserForm', () => {
         })
 
         const { container } = render(
-            <CreateUserForm formId="create-user-form" onSubmit={onSubmit} />,
+            <CreateUserForm
+                formId="create-user-form"
+                onSubmit={onSubmit}
+                error={null}
+            />,
         )
 
         const form = container.querySelector('#create-user-form')
@@ -71,7 +75,11 @@ describe('CreateUserForm', () => {
         })
 
         const { getByTestId } = render(
-            <CreateUserForm formId="create-user-form" onSubmit={onSubmit} />,
+            <CreateUserForm
+                formId="create-user-form"
+                onSubmit={onSubmit}
+                error={null}
+            />,
         )
 
         expect(getByTestId('common-user-fields')).toBeInTheDocument()
@@ -85,7 +93,11 @@ describe('CreateUserForm', () => {
         })
 
         const { getByTestId } = render(
-            <CreateUserForm formId="create-user-form" onSubmit={onSubmit} />,
+            <CreateUserForm
+                formId="create-user-form"
+                onSubmit={onSubmit}
+                error={null}
+            />,
         )
 
         expect(getByTestId('create-password-fields')).toBeInTheDocument()
@@ -99,7 +111,11 @@ describe('CreateUserForm', () => {
         })
 
         const { getByTestId } = render(
-            <CreateUserForm formId="create-user-form" onSubmit={onSubmit} />,
+            <CreateUserForm
+                formId="create-user-form"
+                onSubmit={onSubmit}
+                error={null}
+            />,
         )
 
         expect(getByTestId('avatar-field')).toBeInTheDocument()
@@ -112,7 +128,13 @@ describe('CreateUserForm', () => {
             handleSubmit: vi.fn(),
         })
 
-        render(<CreateUserForm formId="create-user-form" onSubmit={onSubmit} />)
+        render(
+            <CreateUserForm
+                formId="create-user-form"
+                onSubmit={onSubmit}
+                error={null}
+            />,
+        )
 
         expect(mockUseCreateUserForm).toHaveBeenCalledTimes(1)
     })
@@ -125,7 +147,13 @@ describe('CreateUserForm', () => {
             handleSubmit,
         })
 
-        render(<CreateUserForm formId="create-user-form" onSubmit={onSubmit} />)
+        render(
+            <CreateUserForm
+                formId="create-user-form"
+                onSubmit={onSubmit}
+                error={null}
+            />,
+        )
 
         expect(handleSubmit).toHaveBeenCalledTimes(1)
         expect(handleSubmit).toHaveBeenCalledWith(onSubmit)
@@ -161,7 +189,11 @@ describe('CreateUserForm', () => {
         })
 
         const { container } = render(
-            <CreateUserForm formId="create-user-form" onSubmit={onSubmit} />,
+            <CreateUserForm
+                formId="create-user-form"
+                onSubmit={onSubmit}
+                error={null}
+            />,
         )
 
         const form = container.querySelector(
