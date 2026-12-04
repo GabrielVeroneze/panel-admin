@@ -1,75 +1,319 @@
-# React + TypeScript + Vite
+# Panel Admin
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Panel Admin é uma aplicação web de gerenciamento administrativo que permite visualizar e administrar informações relacionadas a usuários, produtos e configurações da aplicação.
 
-Currently, two official plugins are available:
+O projeto foi desenvolvido com React, TypeScript e Redux Toolkit, com foco em organização, reutilização de componentes, gerenciamento de estado, responsividade e qualidade de código.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Dashboard do Panel Admin](docs/images/dashboard.png)
 
-## React Compiler
+## Índice
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- [Demonstração](#demonstração)
+- [Funcionalidades](#funcionalidades)
+- [Tecnologias utilizadas](#tecnologias-utilizadas)
+- [Pré-requisitos](#pré-requisitos)
+- [Instalação e execução](#instalação-e-execução)
+- [Scripts disponíveis](#scripts-disponíveis)
+- [Estrutura de pastas](#estrutura-de-pastas)
+- [Arquitetura e organização](#arquitetura-e-organização)
+- [Testes](#testes)
+- [Deploy](#deploy)
+- [Observações importantes](#observações-importantes)
+- [Licença](#licença)
 
-Note: This will impact Vite dev & build performances.
+---
 
-## Expanding the ESLint configuration
+## Demonstração
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Acesse a aplicação:
 
-```js
-export default defineConfig([
-    globalIgnores(['dist']),
-    {
-        files: ['**/*.{ts,tsx}'],
-        extends: [
-            // Other configs...
+[Panel Admin — Aplicação em produção](https://panel-admin-app.vercel.app)
 
-            // Remove tseslint.configs.recommended and replace with this
-            tseslint.configs.recommendedTypeChecked,
-            // Alternatively, use this for stricter rules
-            tseslint.configs.strictTypeChecked,
-            // Optionally, add this for stylistic rules
-            tseslint.configs.stylisticTypeChecked,
+> A aplicação utiliza o Mock Service Worker (MSW) para simular as respostas da API. Não existe integração com um backend ou banco de dados real.
 
-            // Other configs...
-        ],
-        languageOptions: {
-            parserOptions: {
-                project: ['./tsconfig.node.json', './tsconfig.app.json'],
-                tsconfigRootDir: import.meta.dirname,
-            },
-            // other options...
-        },
-    },
-])
+## Funcionalidades
+
+### Dashboard
+
+- Visualização de indicadores administrativos.
+- Exibição de gráficos e estatísticas.
+- Visualização de sessões por país.
+
+### Autenticação
+
+- Cadastro de usuários.
+- Login e logout.
+- Controle de acesso às rotas protegidas.
+- Recuperação da sessão.
+
+### Usuários
+
+- Listagem de usuários.
+- Pesquisa e filtragem.
+- Paginação.
+- Criação, edição e exclusão de usuários.
+- Exclusão em massa.
+
+### Produtos
+
+- Listagem de produtos.
+- Pesquisa e filtragem.
+- Paginação.
+- Criação, edição e exclusão de produtos.
+- Exclusão em massa.
+- Upload e pré-visualização de imagens.
+
+### Perfil
+
+- Visualização das informações do usuário.
+- Gerenciamento das informações do perfil.
+
+### Configurações
+
+- Atualização das informações gerais.
+- Gerenciamento de preferências.
+- Configurações de senha.
+- Gerenciamento de notificações e e-mail.
+- Gerenciamento de contas sociais e conectadas.
+- Gerenciamento de dispositivos recentes.
+
+## Tecnologias utilizadas
+
+### Tecnologias principais
+
+| Categoria               | Tecnologia                |
+| ----------------------- | ------------------------- |
+| Biblioteca de interface | React                     |
+| Linguagem               | TypeScript                |
+| Build tool              | Vite                      |
+| Roteamento              | React Router              |
+| Gerenciamento de estado | Redux Toolkit             |
+| Requisições HTTP        | Axios                     |
+| Estilização             | Sass / SCSS Modules       |
+| Gráficos                | Recharts                  |
+| Simulação de API        | Mock Service Worker (MSW) |
+
+### Ferramentas de desenvolvimento e testes
+
+| Categoria                 | Tecnologia            |
+| ------------------------- | --------------------- |
+| Testes                    | Vitest                |
+| Testes de componentes     | React Testing Library |
+| Testes end-to-end         | Playwright            |
+| Qualidade de código       | ESLint                |
+| Formatação                | Prettier              |
+| Controle de versão        | Git                   |
+| Hospedagem do repositório | GitHub                |
+| Gerenciador de pacotes    | npm                   |
+
+## Pré-requisitos
+
+Antes de iniciar, certifique-se de possuir:
+
+- Node.js 24.x ou versão compatível com o projeto.
+- npm.
+- Git.
+
+## Instalação e execução
+
+### Clonar o repositório
+
+```bash
+git clone https://github.com/GabrielVeroneze/panel-admin.git
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Acessar o diretório
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-    globalIgnores(['dist']),
-    {
-        files: ['**/*.{ts,tsx}'],
-        extends: [
-            // Other configs...
-            // Enable lint rules for React
-            reactX.configs['recommended-typescript'],
-            // Enable lint rules for React DOM
-            reactDom.configs.recommended,
-        ],
-        languageOptions: {
-            parserOptions: {
-                project: ['./tsconfig.node.json', './tsconfig.app.json'],
-                tsconfigRootDir: import.meta.dirname,
-            },
-            // other options...
-        },
-    },
-])
+```bash
+cd panel-admin
 ```
+
+### Instalar as dependências
+
+```bash
+npm ci
+```
+
+### Variáveis de ambiente
+
+O projeto utiliza variáveis de ambiente para configurar as requisições e o comportamento do Mock Service Worker.
+
+| Variável            | Descrição                       | Valor utilizado    |
+| ------------------- | ------------------------------- | ------------------ |
+| `VITE_API_BASE_URL` | URL base das requisições HTTP   | `/api`             |
+| `VITE_ENABLE_MSW`   | Controla a inicialização do MSW | `true` em produção |
+
+O arquivo `.env.production` habilita o MSW na versão de produção por meio de:
+
+```env
+VITE_ENABLE_MSW=true
+```
+
+Durante o desenvolvimento, o MSW é habilitado por padrão, podendo ser desativado com `VITE_ENABLE_MSW=false`.
+
+A URL base da API é configurada por:
+
+```env
+VITE_API_BASE_URL=/api
+```
+
+### Executar a aplicação
+
+```bash
+npm run dev
+```
+
+A aplicação estará disponível em:
+
+```text
+http://localhost:5173
+```
+
+## Scripts disponíveis
+
+### Desenvolvimento e build
+
+| Comando           | Descrição                                                                 |
+| ----------------- | ------------------------------------------------------------------------- |
+| `npm run dev`     | Inicia o servidor de desenvolvimento.                                     |
+| `npm run build`   | Executa a verificação de tipos com TypeScript e gera o build de produção. |
+| `npm run preview` | Executa uma prévia local do build de produção.                            |
+
+### Qualidade e formatação
+
+| Comando                | Descrição                             |
+| ---------------------- | ------------------------------------- |
+| `npm run lint`         | Executa a análise estática do código. |
+| `npm run format`       | Formata os arquivos do projeto.       |
+| `npm run format:check` | Verifica a formatação dos arquivos.   |
+
+### Testes automatizados
+
+| Comando                 | Descrição                                                |
+| ----------------------- | -------------------------------------------------------- |
+| `npm run test`          | Executa os testes com Vitest em modo de desenvolvimento. |
+| `npm run test:run`      | Executa os testes sem modo de observação contínua.       |
+| `npm run test:ui`       | Abre a interface do Vitest.                              |
+| `npm run test:coverage` | Executa os testes e gera o relatório de cobertura.       |
+
+### Testes end-to-end
+
+| Comando                   | Descrição                                    |
+| ------------------------- | -------------------------------------------- |
+| `npm run test:e2e`        | Executa os testes end-to-end com Playwright. |
+| `npm run test:e2e:ui`     | Abre a interface do Playwright.              |
+| `npm run test:e2e:headed` | Executa os testes com o navegador visível.   |
+| `npm run test:e2e:report` | Abre o relatório dos testes end-to-end.      |
+
+## Estrutura de pastas
+
+A aplicação utiliza uma organização baseada em funcionalidades, mantendo os arquivos relacionados a cada domínio agrupados em seus respectivos diretórios.
+
+```text
+panel-admin/
+├── public/
+├── e2e/
+├── docs/
+│   └── images/
+├── src/
+│   ├── app/
+│   ├── features/
+│   │   ├── auth/
+│   │   ├── dashboard/
+│   │   ├── products/
+│   │   ├── profile/
+│   │   ├── settings/
+│   │   └── users/
+│   ├── shared/
+│   ├── store/
+│   ├── styles/
+│   ├── tests/
+│   └── mocks/
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.ts
+├── vitest.config.ts
+├── playwright.config.ts
+├── vercel.json
+├── LICENSE
+└── README.md
+```
+
+### Descrição dos diretórios
+
+- `public/`: arquivos estáticos públicos, incluindo o favicon e o Service Worker do MSW.
+- `e2e/`: testes end-to-end executados com Playwright.
+- `docs/`: recursos utilizados na documentação do projeto.
+- `src/app/`: inicialização e configuração da aplicação.
+- `src/features/`: funcionalidades organizadas por domínio.
+- `src/shared/`: componentes, hooks, serviços e utilitários reutilizáveis.
+- `src/store/`: configuração e gerenciamento do estado global com Redux Toolkit.
+- `src/styles/`: tokens, variáveis e estilos globais.
+- `src/tests/`: configurações e recursos compartilhados de testes.
+- `src/mocks/`: configuração e handlers utilizados na simulação da API.
+
+## Arquitetura e organização
+
+O projeto utiliza uma organização baseada em funcionalidades (_Feature-Based Architecture_), mantendo os arquivos relacionados a cada domínio agrupados em seus respectivos módulos.
+
+A aplicação separa as responsabilidades entre:
+
+- **App:** inicialização e configuração da aplicação.
+- **Features:** funcionalidades e regras específicas de cada domínio.
+- **Shared:** componentes, hooks, serviços e utilitários compartilhados.
+- **Store:** configuração e gerenciamento do estado global.
+
+O Redux Toolkit é utilizado para gerenciamento do estado global, enquanto o React Router é responsável pelo roteamento e controle de acesso às páginas.
+
+As requisições HTTP são realizadas com Axios, utilizando o MSW para interceptar as chamadas e fornecer respostas simuladas.
+
+A estilização utiliza Sass Modules, permitindo o encapsulamento dos estilos dos componentes.
+
+## Testes
+
+O projeto possui testes automatizados para verificar o comportamento dos componentes, a integração entre funcionalidades e os principais fluxos da aplicação.
+
+### Testes de componentes e integração
+
+Executados com Vitest e React Testing Library, verificam o comportamento dos componentes e a integração entre diferentes partes da aplicação.
+
+### Testes end-to-end
+
+Executados com Playwright, validam os principais fluxos da aplicação em um navegador real.
+
+### Cobertura de testes
+
+O projeto conta com mais de 2.000 testes de componentes e integração e mais de 60 testes end-to-end, contribuindo para a confiabilidade e manutenção da aplicação.
+
+## Deploy
+
+A aplicação está hospedada na Vercel e utiliza integração com o GitHub para automatizar os deployments.
+
+A versão publicada pode ser acessada em:
+
+[https://panel-admin-app.vercel.app](https://panel-admin-app.vercel.app)
+
+### Configuração de produção
+
+- **Plataforma:** Vercel.
+- **Build:** Vite.
+- **Comando de build:** `npm run build`.
+- **Diretório de saída:** `dist/`.
+- **Roteamento:** fallback para `index.html`, configurado no arquivo `vercel.json`.
+- **API simulada:** MSW habilitado em produção.
+
+## Observações importantes
+
+- A aplicação utiliza Mock Service Worker (MSW) para simular as respostas da API.
+- Não existe integração com um backend ou banco de dados real.
+- Os dados utilizados na demonstração são simulados.
+- As operações de cadastro, edição e exclusão representam fluxos demonstrativos da interface.
+- A autenticação é simulada e não deve ser utilizada para proteger informações reais.
+- As alterações realizadas na aplicação não representam persistência em um banco de dados real.
+
+## Licença
+
+Este projeto está licenciado sob a licença MIT.
+
+Consulte o arquivo [LICENSE](LICENSE) para obter mais informações.
