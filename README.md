@@ -211,12 +211,13 @@ A aplicação utiliza uma organização baseada em funcionalidades, mantendo os 
 
 ```text
 panel-admin/
-├── public/
-├── e2e/
 ├── docs/
 │   └── images/
+├── e2e/
+├── public/
 ├── src/
 │   ├── app/
+│   ├── assets/
 │   ├── features/
 │   │   ├── auth/
 │   │   ├── dashboard/
@@ -224,11 +225,13 @@ panel-admin/
 │   │   ├── profile/
 │   │   ├── settings/
 │   │   └── users/
+│   └── mocks/
+│   └── routes/
+│   └── services/
 │   ├── shared/
 │   ├── store/
 │   ├── styles/
 │   ├── tests/
-│   └── mocks/
 ├── index.html
 ├── package.json
 ├── package-lock.json
