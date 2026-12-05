@@ -113,11 +113,11 @@ Acesse a aplicação:
 
 ## Pré-requisitos
 
-Antes de iniciar, certifique-se de possuir:
+Antes de começar, certifique-se de possuir as seguintes ferramentas instaladas:
 
-- Node.js 24.x ou versão compatível com o projeto.
-- npm.
-- Git.
+- [Node.js](https://nodejs.org/) (versão 24 ou superior).
+- [npm](https://www.npmjs.com/).
+- [Git](https://git-scm.com/).
 
 ## Instalação e execução
 
@@ -127,7 +127,7 @@ Antes de iniciar, certifique-se de possuir:
 git clone https://github.com/GabrielVeroneze/panel-admin.git
 ```
 
-### Acessar o diretório
+### Acessar a pasta do projeto
 
 ```bash
 cd panel-admin
@@ -141,25 +141,35 @@ npm ci
 
 ### Variáveis de ambiente
 
-O projeto utiliza variáveis de ambiente para configurar as requisições e o comportamento do Mock Service Worker.
+O projeto utiliza variáveis de ambiente para configurar a URL base das requisições HTTP e controlar a inicialização do Mock Service Worker (MSW).
 
-| Variável            | Descrição                       | Valor utilizado    |
-| ------------------- | ------------------------------- | ------------------ |
-| `VITE_API_BASE_URL` | URL base das requisições HTTP   | `/api`             |
-| `VITE_ENABLE_MSW`   | Controla a inicialização do MSW | `true` em produção |
+| Variável            | Descrição                               | Valor utilizado                               |
+| ------------------- | --------------------------------------- | --------------------------------------------- |
+| `VITE_API_BASE_URL` | Define a URL base das requisições HTTP. | `/api`                                        |
+| `VITE_ENABLE_MSW`   | Controla a inicialização do MSW.        | `true` em produção; `false` para desativá-lo. |
 
-O arquivo `.env.production` habilita o MSW na versão de produção por meio de:
+**Configuração de produção**
+
+O arquivo `.env.production` habilita o MSW na versão de produção:
 
 ```env
 VITE_ENABLE_MSW=true
 ```
 
-Durante o desenvolvimento, o MSW é habilitado por padrão, podendo ser desativado com `VITE_ENABLE_MSW=false`.
+**Configuração da API**
 
-A URL base da API é configurada por:
+A URL base da API é definida por meio da variável `VITE_API_BASE_URL`:
 
 ```env
 VITE_API_BASE_URL=/api
+```
+
+**Ambiente de desenvolvimento**
+
+Durante o desenvolvimento, o MSW é habilitado por padrão. Para desativá-lo, defina a seguinte variável:
+
+```env
+VITE_ENABLE_MSW=false
 ```
 
 ### Executar a aplicação
