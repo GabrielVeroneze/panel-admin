@@ -36,6 +36,7 @@ Acesse a aplicação:
 ### Dashboard
 
 - Visualização de indicadores administrativos.
+- Acompanhamento de informações sobre vendas e visitantes.
 - Exibição de gráficos e estatísticas.
 - Visualização de sessões por país.
 
@@ -45,22 +46,23 @@ Acesse a aplicação:
 - Login e logout.
 - Controle de acesso às rotas protegidas.
 - Recuperação da sessão.
+- Persistência da sessão durante a navegação.
 
 ### Usuários
 
 - Listagem de usuários.
-- Pesquisa e filtragem.
-- Paginação.
-- Criação, edição e exclusão de usuários.
-- Exclusão em massa.
+- Pesquisa, filtragem e paginação.
+- Seleção individual e múltipla de registros.
+- Criação e edição de usuários.
+- Exclusão individual e em massa.
 
 ### Produtos
 
 - Listagem de produtos.
-- Pesquisa e filtragem.
-- Paginação.
-- Criação, edição e exclusão de produtos.
-- Exclusão em massa.
+- Pesquisa, filtragem e paginação.
+- Seleção individual e múltipla de registros.
+- Criação e edição de produtos.
+- Exclusão individual e em massa.
 - Upload e pré-visualização de imagens.
 
 ### Perfil
@@ -70,11 +72,14 @@ Acesse a aplicação:
 
 ### Configurações
 
-- Atualização das informações gerais.
-- Gerenciamento de preferências.
-- Configurações de senha.
-- Gerenciamento de notificações e e-mail.
-- Gerenciamento de contas sociais e conectadas.
+- Atualização do avatar.
+- Gerenciamento das informações gerais.
+- Personalização das preferências da aplicação.
+- Gerenciamento de senha.
+- Configuração de notificações.
+- Configuração de preferências de e-mail.
+- Gerenciamento de contas sociais.
+- Gerenciamento de contas conectadas.
 - Gerenciamento de dispositivos recentes.
 
 ## Tecnologias utilizadas
