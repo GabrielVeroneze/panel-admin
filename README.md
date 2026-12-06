@@ -29,7 +29,9 @@ Acesse a aplicação:
 
 [Panel Admin — Aplicação em produção](https://panel-admin-app.vercel.app)
 
-> A aplicação utiliza o Mock Service Worker (MSW) para simular as respostas da API. Não existe integração com um backend ou banco de dados real.
+> A aplicação utiliza MSW para simular as requisições à API.
+> Os dados e operações possuem finalidade demonstrativa e
+> não são persistidos em um backend ou banco de dados real.
 
 ## Funcionalidades
 
