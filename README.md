@@ -277,18 +277,20 @@ panel-admin/
 
 O projeto utiliza uma organização baseada em funcionalidades (_Feature-Based Architecture_), mantendo os arquivos relacionados a cada domínio agrupados em seus respectivos módulos.
 
+Essa abordagem facilita a separação de responsabilidades,
+a reutilização de recursos compartilhados e a manutenção do código.
+
 A aplicação separa as responsabilidades entre:
 
 - **App:** inicialização e configuração da aplicação.
-- **Features:** funcionalidades e regras específicas de cada domínio.
+- **Features:** funcionalidades e seus respectivos recursos.
 - **Shared:** componentes, hooks, serviços e utilitários compartilhados.
 - **Store:** configuração e gerenciamento do estado global.
+- **Styles:** estilos globais e recursos do sistema de design.
 
-O Redux Toolkit é utilizado para gerenciamento do estado global, enquanto o React Router é responsável pelo roteamento e controle de acesso às páginas.
-
-As requisições HTTP são realizadas com Axios, utilizando o MSW para interceptar as chamadas e fornecer respostas simuladas.
-
-A estilização utiliza Sass Modules, permitindo o encapsulamento dos estilos dos componentes.
+Para conhecer mais detalhes sobre a arquitetura e as decisões
+tomadas durante o desenvolvimento, consulte
+[Documentação da arquitetura](docs/architecture.md).
 
 ## Testes
 
