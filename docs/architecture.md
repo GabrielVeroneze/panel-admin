@@ -181,7 +181,15 @@ A estrutura de navegação também utiliza layouts para compartilhar elementos v
 
 O React Router disponibiliza ainda o tratamento de erros por meio da propriedade `errorElement`, permitindo apresentar uma página específica quando ocorrem erros tratados pela configuração das rotas.
 
-## 7. Estilização e sistema de design
+## 7. Validação de formulários
+
+A validação dos dados dos formulários é realizada com Zod, permitindo definir esquemas e regras que determinam quais informações são consideradas válidas.
+
+A integração com React Hook Form permite aplicar essas validações durante o preenchimento e o envio dos formulários, além de disponibilizar os erros para apresentação na interface.
+
+Essa abordagem contribui para a consistência dos dados e proporciona feedback ao usuário quando as informações fornecidas não atendem aos critérios estabelecidos.
+
+## 8. Estilização e sistema de design
 
 A estilização utiliza Sass (SCSS) e CSS Modules para organizar os estilos da aplicação.
 
@@ -193,11 +201,11 @@ A interface também utiliza componentes reutilizáveis para manter a consistênc
 
 Essa abordagem permite que os componentes mantenham seus próprios estilos sem perder a integração com os padrões globais da aplicação.
 
-## 8. Estratégia de testes
+## 9. Estratégia de testes
 
 A qualidade da aplicação é validada por diferentes níveis de testes, utilizando ferramentas específicas para cada finalidade.
 
-### 8.1. Testes unitários e de integração
+### 9.1. Testes unitários e de integração
 
 Os testes são executados com Vitest e React Testing Library.
 
@@ -205,7 +213,7 @@ O objetivo é verificar o comportamento dos componentes, funcionalidades e integ
 
 Os testes também utilizam MSW para simular respostas da API, permitindo validar os diferentes cenários de sucesso, carregamento e erro.
 
-### 8.2. Testes end-to-end
+### 9.2. Testes end-to-end
 
 Os testes E2E são realizados com Playwright.
 
@@ -215,45 +223,45 @@ As requisições HTTP são interceptadas durante esses testes para controlar as 
 
 Essa combinação de estratégias permite verificar tanto comportamentos isolados quanto a experiência de utilização da aplicação.
 
-## 9. Decisões arquiteturais
+## 10. Decisões arquiteturais
 
 Durante o desenvolvimento, algumas decisões foram tomadas para manter a organização do código e evitar complexidade desnecessária.
 
-### 9.1. Organização baseada em funcionalidades
+### 10.1. Organização baseada em funcionalidades
 
 A organização por funcionalidades foi adotada para manter os arquivos relacionados a cada domínio agrupados.
 
 Essa abordagem facilita a localização dos recursos, reduz a dependência entre módulos e permite que cada funcionalidade evolua de maneira mais independente.
 
-### 9.2. Separação entre recursos específicos e compartilhados
+### 10.2. Separação entre recursos específicos e compartilhados
 
 A divisão entre `features` e `shared` permite distinguir recursos específicos de uma funcionalidade daqueles que podem ser reutilizados em diferentes partes da aplicação.
 
 Essa separação evita duplicação de código sem exigir que todos os componentes sejam transformados em recursos genéricos.
 
-### 9.3. Redux Toolkit para gerenciamento de estado
+### 10.3. Redux Toolkit para gerenciamento de estado
 
 O Redux Toolkit foi escolhido para centralizar o estado global e organizar as operações assíncronas.
 
 Sua utilização permite manter os dados compartilhados e seus respectivos estados em uma estrutura previsível.
 
-### 9.4. MSW para simulação da API
+### 10.4. MSW para simulação da API
 
 O MSW foi adotado para simular a comunicação com o backend sem a necessidade de desenvolver ou integrar uma API real.
 
 Essa decisão permitiu implementar e validar os fluxos da aplicação, mantendo o projeto independente de uma infraestrutura externa.
 
-### 9.5. SCSS e CSS Modules para estilização
+### 10.5. SCSS e CSS Modules para estilização
 
 A combinação de Sass e CSS Modules foi escolhida para permitir a organização dos estilos, reutilização de recursos globais e isolamento dos estilos específicos dos componentes.
 
-### 9.6. Separação entre testes de interface e testes E2E
+### 10.6. Separação entre testes de interface e testes E2E
 
 Vitest e React Testing Library são utilizados para validar componentes e integrações, enquanto Playwright verifica fluxos completos no navegador.
 
 Essa divisão permite utilizar a ferramenta mais adequada para cada nível de validação, evitando depender exclusivamente de testes end-to-end.
 
-## 10. Considerações finais
+## 11. Considerações finais
 
 A arquitetura do Panel Admin foi estruturada para manter as responsabilidades bem definidas, favorecer a reutilização de recursos e facilitar a manutenção do código.
 
