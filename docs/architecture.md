@@ -261,7 +261,22 @@ Vitest e React Testing Library são utilizados para validar componentes e integr
 
 Essa divisão permite utilizar a ferramenta mais adequada para cada nível de validação, evitando depender exclusivamente de testes end-to-end.
 
-## 11. Considerações finais
+## 11. Limitações e observações
+
+O Panel Admin é um projeto demonstrativo desenvolvido com foco na aplicação de conceitos e tecnologias utilizados no desenvolvimento de interfaces administrativas.
+
+A aplicação utiliza Mock Service Worker (MSW) para simular a comunicação com uma API, não possuindo um backend ou banco de dados real.
+
+Dessa forma:
+
+- **Dados demonstrativos:** as informações de usuários, produtos, configurações e indicadores apresentados na aplicação são fictícias.
+- **Persistência:** as operações de cadastro, edição e exclusão são simuladas e não garantem a persistência dos dados.
+- **Autenticação:** os fluxos de login, gerenciamento de sessão e controle de acesso são demonstrativos, não representando um mecanismo real de segurança.
+- **Integrações externas:** funcionalidades que dependem de serviços externos não possuem integração real.
+
+O projeto não tem como objetivo oferecer um sistema administrativo pronto para produção, mas demonstrar a implementação de uma aplicação frontend com diferentes funcionalidades, organização arquitetural e testes automatizados.
+
+## 12. Considerações finais
 
 A arquitetura do Panel Admin foi estruturada para manter as responsabilidades bem definidas, favorecer a reutilização de recursos e facilitar a manutenção do código.
 
