@@ -88,17 +88,19 @@ Acesse a aplicação:
 
 ### Tecnologias principais
 
-| Categoria               | Tecnologia                |
-| ----------------------- | ------------------------- |
-| Biblioteca de interface | React                     |
-| Linguagem               | TypeScript                |
-| Build tool              | Vite                      |
-| Roteamento              | React Router              |
-| Gerenciamento de estado | Redux Toolkit             |
-| Requisições HTTP        | Axios                     |
-| Estilização             | Sass / SCSS Modules       |
-| Gráficos                | Recharts                  |
-| Simulação de API        | Mock Service Worker (MSW) |
+| Categoria                    | Tecnologia                |
+| ---------------------------- | ------------------------- |
+| Biblioteca de interface      | React                     |
+| Linguagem                    | TypeScript                |
+| Build tool                   | Vite                      |
+| Roteamento                   | React Router              |
+| Gerenciamento de estado      | Redux Toolkit             |
+| Requisições HTTP             | Axios                     |
+| Estilização                  | Sass / SCSS Modules       |
+| Gráficos                     | Recharts                  |
+| Simulação de API             | Mock Service Worker (MSW) |
+| Gerenciamento de formulários | React Hook Form           |
+| Validação de dados           | Zod                       |
 
 ### Ferramentas de desenvolvimento e testes
 
@@ -145,10 +147,10 @@ npm ci
 
 O projeto utiliza variáveis de ambiente para configurar a URL base das requisições HTTP e controlar a inicialização do Mock Service Worker (MSW).
 
-| Variável            | Descrição                               | Valor utilizado                               |
-| ------------------- | --------------------------------------- | --------------------------------------------- |
-| `VITE_API_BASE_URL` | Define a URL base das requisições HTTP. | `/api`                                        |
-| `VITE_ENABLE_MSW`   | Controla a inicialização do MSW.        | `true` em produção; `false` para desativá-lo. |
+| Variável            | Descrição                               | Valor utilizado                                                        |
+| ------------------- | --------------------------------------- | ---------------------------------------------------------------------- |
+| `VITE_API_BASE_URL` | Define a URL base das requisições HTTP. | `/api`                                                                 |
+| `VITE_ENABLE_MSW`   | Controla a inicialização do MSW.        | Habilitado por padrão em desenvolvimento e explicitamente em produção. |
 
 **Configuração de produção**
 
@@ -242,13 +244,13 @@ panel-admin/
 │   │   ├── profile/
 │   │   ├── settings/
 │   │   └── users/
-│   └── mocks/
-│   └── routes/
-│   └── services/
+│   ├── mocks/
+│   ├── routes/
+│   ├── services/
 │   ├── shared/
 │   ├── store/
 │   ├── styles/
-│   ├── tests/
+│   └── tests/
 ├── index.html
 ├── package.json
 ├── package-lock.json
@@ -267,7 +269,7 @@ panel-admin/
 - `docs/`: recursos utilizados na documentação do projeto.
 - `src/app/`: inicialização e configuração da aplicação.
 - `src/features/`: funcionalidades organizadas por domínio.
-- `src/shared/`: componentes, hooks, serviços e utilitários reutilizáveis.
+- `src/shared/`: componentes, hooks, tipos e utilitários compartilhados entre funcionalidades.
 - `src/store/`: configuração e gerenciamento do estado global com Redux Toolkit.
 - `src/styles/`: tokens, variáveis e estilos globais.
 - `src/tests/`: configurações e recursos compartilhados de testes.
@@ -306,7 +308,7 @@ Executados com Playwright, validam os principais fluxos da aplicação em um nav
 
 ### Cobertura de testes
 
-O projeto conta com mais de 2.000 testes de componentes e integração e mais de 60 testes end-to-end, contribuindo para a confiabilidade e manutenção da aplicação.
+O projeto conta com mais de 2.000 testes automatizados de componentes e integração e mais de 60 testes end-to-end, contribuindo para a confiabilidade e manutenção da aplicação.
 
 ## Deploy
 
