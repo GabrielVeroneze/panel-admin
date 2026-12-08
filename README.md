@@ -33,6 +33,30 @@ Acesse a aplicação:
 > Os dados e operações possuem finalidade demonstrativa e
 > não são persistidos em um backend ou banco de dados real.
 
+### Dashboard
+
+![Dashboard do Panel Admin](docs/images/dashboard.png)
+
+### Gerenciamento de usuários
+
+![Gerenciamento de usuários do Panel Admin](docs/images/users.png)
+
+### Gerenciamento de produtos
+
+![Gerenciamento de produtos do Panel Admin](docs/images/products.png)
+
+### Perfil do usuário
+
+![Perfil do usuário no Panel Admin](docs/images/profile.png)
+
+### Configurações
+
+![Configurações do Panel Admin](docs/images/settings.png)
+
+### Responsividade
+
+![Dashboard do Panel Admin em tablet e mobile](docs/screenshots/dashboard-responsive.png)
+
 ## Funcionalidades
 
 ### Dashboard
