@@ -37,13 +37,76 @@ Acesse a aplicação:
 
 ![Dashboard do Panel Admin](docs/images/dashboard.png)
 
+<details>
+<summary><strong>Visualizar demonstração dos indicadores e gráficos</strong></summary>
+
+**Indicadores e gráficos:** visualização dos indicadores do dashboard e interação com os gráficos.
+
+![Indicadores e gráficos](docs/gifs/dashboard/indicators-charts.gif)
+
+</details>
+
 ### Gerenciamento de usuários
 
 ![Gerenciamento de usuários do Panel Admin](docs/images/users.png)
 
+<details>
+<summary><strong>Visualizar demonstrações do gerenciamento de usuários</strong></summary>
+
+**Listagem de usuários:** visualização dos usuários cadastrados e navegação entre as páginas.
+
+![Listagem de usuários](docs/gifs/users/user-list.gif)
+
+**Busca de usuários:** localização de usuários por meio da funcionalidade de busca.
+
+![Busca de usuários](docs/gifs/users/user-search.gif)
+
+**Criação de usuário:** preenchimento e envio do formulário para cadastrar um novo usuário.
+
+![Criação de usuário](docs/gifs/users/user-create.gif)
+
+**Edição de usuário:** alteração das informações de um usuário existente.
+
+![Edição de usuário](docs/gifs/users/user-edit.gif)
+
+**Exclusão de usuário:** remoção de um usuário da listagem.
+
+![Exclusão de usuário](docs/gifs/users/user-delete.gif)
+
+**Perfil do usuário:** visualização das informações detalhadas de um usuário.
+
+![Perfil do usuário](docs/gifs/users/user-profile.gif)
+
+</details>
+
 ### Gerenciamento de produtos
 
 ![Gerenciamento de produtos do Panel Admin](docs/images/products.png)
+
+<details>
+<summary><strong>Visualizar demonstrações do gerenciamento de produtos</strong></summary>
+
+**Listagem de produtos:** visualização dos produtos cadastrados.
+
+![Listagem de produtos](docs/gifs/products/product-list.gif)
+
+**Busca de produtos:** localização de produtos por meio da funcionalidade de busca.
+
+![Busca de produtos](docs/gifs/products/product-search.gif)
+
+**Criação de produto:** preenchimento do formulário para cadastrar um novo produto.
+
+![Criação de produto](docs/gifs/products/product-create.gif)
+
+**Edição de produto:** alteração das informações de um produto existente.
+
+![Edição de produto](docs/gifs/products/product-edit.gif)
+
+**Exclusão de produto:** remoção de um produto da listagem.
+
+![Exclusão de produto](docs/gifs/products/product-delete.gif)
+
+</details>
 
 ### Perfil do usuário
 
@@ -53,9 +116,45 @@ Acesse a aplicação:
 
 ![Configurações do Panel Admin](docs/images/settings.png)
 
+<details>
+<summary><strong>Visualizar demonstrações das configurações</strong></summary>
+
+**Perfil e preferências:** edição das informações pessoais e configuração das preferências da aplicação.
+
+![Perfil e preferências](docs/gifs/settings/profile-preferences.gif)
+
+**Segurança:** gerenciamento das configurações relacionadas à senha e à segurança da conta.
+
+![Segurança](docs/gifs/settings/security.gif)
+
+**Notificações e e-mail:** gerenciamento das preferências de notificações e configurações de e-mail.
+
+![Notificações e e-mail](docs/gifs/settings/notifications-email.gif)
+
+**Contas e dispositivos:** visualização e gerenciamento das contas conectadas e dos dispositivos utilizados.
+
+![Contas e dispositivos](docs/gifs/settings/accounts-devices.gif)
+
+</details>
+
 ### Responsividade
 
 ![Dashboard do Panel Admin em tablet e mobile](docs/screenshots/dashboard-responsive.png)
+
+### Autenticação
+
+<details>
+<summary><strong>Visualizar demonstrações de autenticação</strong></summary>
+
+**Login e logout:** autenticação na aplicação e encerramento da sessão do usuário.
+
+![Login e logout](docs/gifs/authentication/login-logout.gif)
+
+**Cadastro:** preenchimento do formulário de cadastro e criação de uma nova conta.
+
+![Cadastro](docs/gifs/authentication/sign-up.gif)
+
+</details>
 
 ## Funcionalidades
 
