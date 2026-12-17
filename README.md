@@ -139,7 +139,7 @@ Acesse a aplicação:
 
 ### Responsividade
 
-![Dashboard do Panel Admin em tablet e mobile](docs/screenshots/dashboard-responsive.png)
+![Dashboard do Panel Admin em tablet e mobile](docs/images/dashboard-responsive.png)
 
 ### Autenticação
 
