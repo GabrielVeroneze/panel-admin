@@ -150,6 +150,16 @@ Acesse a aplicação:
 
 ### Autenticação
 
+#### Sign In
+
+[![Tela de login do Panel Admin](docs/images/previews/sign-in.png)](docs/images/full/sign-in.png)
+<sub>Clique na imagem para visualizar a captura de tela completa.</sub>
+
+#### Sign Up
+
+[![Tela de cadastro do Panel Admin](docs/images/previews/sign-up.png)](docs/images/full/sign-up.png)
+<sub>Clique na imagem para visualizar a captura de tela completa.</sub>
+
 <details>
 <summary><strong>Visualizar demonstrações de autenticação</strong></summary>
 
