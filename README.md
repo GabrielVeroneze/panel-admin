@@ -4,7 +4,8 @@ Panel Admin é uma aplicação web de gerenciamento administrativo que permite v
 
 O projeto foi desenvolvido com React, TypeScript e Redux Toolkit, com foco em organização, reutilização de componentes, gerenciamento de estado, responsividade e qualidade de código.
 
-![Dashboard do Panel Admin](docs/images/dashboard.png)
+[![Dashboard do Panel Admin](docs/images/previews/dashboard.png)](docs/images/full/dashboard.png)
+<sub>Clique na imagem para visualizar a captura de tela completa.</sub>
 
 ## Índice
 
@@ -35,7 +36,8 @@ Acesse a aplicação:
 
 ### Dashboard
 
-![Dashboard do Panel Admin](docs/images/dashboard.png)
+[![Dashboard do Panel Admin](docs/images/previews/dashboard.png)](docs/images/full/dashboard.png)
+<sub>Clique na imagem para visualizar a captura de tela completa.</sub>
 
 <details>
 <summary><strong>Visualizar demonstração dos indicadores e gráficos</strong></summary>
@@ -48,7 +50,8 @@ Acesse a aplicação:
 
 ### Gerenciamento de usuários
 
-![Gerenciamento de usuários do Panel Admin](docs/images/users.png)
+[![Gerenciamento de usuários do Panel Admin](docs/images/previews/users.png)](docs/images/full/users.png)
+<sub>Clique na imagem para visualizar a captura de tela completa.</sub>
 
 <details>
 <summary><strong>Visualizar demonstrações do gerenciamento de usuários</strong></summary>
@@ -81,7 +84,8 @@ Acesse a aplicação:
 
 ### Gerenciamento de produtos
 
-![Gerenciamento de produtos do Panel Admin](docs/images/products.png)
+[![Gerenciamento de produtos do Panel Admin](docs/images/previews/products.png)](docs/images/full/products.png)
+<sub>Clique na imagem para visualizar a captura de tela completa.</sub>
 
 <details>
 <summary><strong>Visualizar demonstrações do gerenciamento de produtos</strong></summary>
@@ -110,11 +114,13 @@ Acesse a aplicação:
 
 ### Perfil do usuário
 
-![Perfil do usuário no Panel Admin](docs/images/profile.png)
+[![Perfil do usuário no Panel Admin](docs/images/previews/profile.png)](docs/images/full/profile.png)
+<sub>Clique na imagem para visualizar a captura de tela completa.</sub>
 
 ### Configurações
 
-![Configurações do Panel Admin](docs/images/settings.png)
+[![Configurações do Panel Admin](docs/images/previews/settings.png)](docs/images/full/settings.png)
+<sub>Clique na imagem para visualizar a captura de tela completa.</sub>
 
 <details>
 <summary><strong>Visualizar demonstrações das configurações</strong></summary>
@@ -139,7 +145,8 @@ Acesse a aplicação:
 
 ### Responsividade
 
-![Dashboard do Panel Admin em tablet e mobile](docs/images/dashboard-responsive.png)
+[![Dashboard do Panel Admin em tablet e mobile](docs/images/previews/dashboard-responsive.png)](docs/images/full/dashboard-responsive.png)
+<sub>Clique na imagem para visualizar a captura de tela completa.</sub>
 
 ### Autenticação
 
