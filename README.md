@@ -76,10 +76,6 @@ Acesse a aplicação:
 
 ![Exclusão de usuário](docs/gifs/users/user-delete.gif)
 
-**Perfil do usuário:** visualização das informações detalhadas de um usuário.
-
-![Perfil do usuário](docs/gifs/users/user-profile.gif)
-
 </details>
 
 ### Gerenciamento de produtos
@@ -116,6 +112,15 @@ Acesse a aplicação:
 
 [![Perfil do usuário no Panel Admin](docs/images/previews/profile.png)](docs/images/full/profile.png)
 <sub>Clique na imagem para visualizar a captura de tela completa.</sub>
+
+<details>
+<summary><strong>Visualizar demonstração do perfil do usuário</strong></summary>
+
+**Visualização do perfil:** apresentação das informações detalhadas de um usuário selecionado.
+
+![Perfil do usuário](docs/gifs/users/user-profile.gif)
+
+</details>
 
 ### Configurações
 
