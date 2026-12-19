@@ -23,7 +23,8 @@ export const useConnectedAccount = (account: ConnectedAccount) => {
                 typeof error === 'string'
                     ? error
                     : getApiErrorMessage(error, {
-                          fallback: 'Unable to disconnect account. Please try again.',
+                          fallback:
+                              'Unable to disconnect account. Please try again.',
                       }),
             )
         }
