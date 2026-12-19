@@ -25,10 +25,10 @@ A estrutura principal do projeto está organizada em diretórios com responsabil
 | Diretório   | Responsabilidade                                                                       |
 | ----------- | -------------------------------------------------------------------------------------- |
 | `app/`      | Inicialização e configuração da aplicação.                                             |
-| `assets/`	  | Recursos estáticos utilizados pela aplicação.                                          |
+| `assets/`   | Recursos estáticos utilizados pela aplicação.                                          |
 | `features/` | Organização das funcionalidades e seus respectivos recursos.                           |
-| `mocks/`	  | Configuração e handlers utilizados na simulação da API.                                |
-| `routes/`	  | Configuração das rotas e da navegação da aplicação.                                    |
+| `mocks/`    | Configuração e handlers utilizados na simulação da API.                                |
+| `routes/`   | Configuração das rotas e da navegação da aplicação.                                    |
 | `services/` | Serviços utilizados pela aplicação, incluindo a configuração de comunicação com a API. |
 | `shared/`   | Recursos reutilizáveis e compartilhados entre funcionalidades.                         |
 | `store/`    | Configuração e gerenciamento do estado global.                                         |
